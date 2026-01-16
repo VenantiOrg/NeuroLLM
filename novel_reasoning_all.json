@@ -1,0 +1,93 @@
+{
+  "suite": "all",
+  "model_type": "dendritic",
+  "checkpoint": "",
+  "device": "cpu",
+  "samples": 20,
+  "length_extrapolation": {
+    "train_range": {
+      "add": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "total": 20
+      },
+      "sub": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "total": 20
+      },
+      "mul": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "total": 20
+      },
+      "reverse": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "total": 20
+      },
+      "sort": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "total": 20
+      }
+    },
+    "test_range": {
+      "add": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "total": 20
+      },
+      "sub": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "total": 20
+      },
+      "mul": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "total": 20
+      },
+      "reverse": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "total": 20
+      },
+      "sort": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "total": 20
+      }
+    }
+  },
+  "compositional_logic": {
+    "train_chain": {
+      "accuracy": 0.0,
+      "correct": 0,
+      "total": 20
+    },
+    "test_chain": {
+      "accuracy": 0.0,
+      "correct": 0,
+      "total": 20
+    }
+  },
+  "counterfactual": {
+    "train_chain": {
+      "accuracy": 0.0,
+      "correct": 0,
+      "total": 20
+    },
+    "test_chain": {
+      "accuracy": 0.0,
+      "correct": 0,
+      "total": 20
+    }
+  },
+  "memory": {
+    "enabled": true,
+    "avg_cosine_similarity": -0.06929738353937864,
+    "samples": 20
+  },
+  "elapsed_sec": 3.9207968711853027
+}

@@ -1,0 +1,110 @@
+# NeuroLLM .gitignore
+# Comprehensive exclusions for clean repository
+
+# =====================
+# Model Checkpoints (Large files)
+# =====================
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+checkpoints/
+*.h5
+
+# =====================
+# Python
+# =====================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# =====================
+# Virtual Environments
+# =====================
+venv/
+ENV/
+env/
+.venv/
+
+# =====================
+# Jupyter Notebooks
+# =====================
+.ipynb_checkpoints/
+*.ipynb
+
+# =====================
+# Logs & Results (can be regenerated)
+# =====================
+logs/
+*.log
+*_results.json
+*_benchmark*.json
+*_log.jsonl
+training_metrics.json
+outputs/
+
+# =====================
+# OS Files
+# =====================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+
+# =====================
+# IDE & Editor
+# =====================
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-*
+.spyderproject
+.spyproject
+
+# =====================
+# Testing & Coverage
+# =====================
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+
+# =====================
+# Data (can be downloaded)
+# =====================
+data/
+experiments/data/
+
+# =====================
+# Misc
+# =====================
+*.bak
+*.tmp
+*.temp
+.env
+.env.local

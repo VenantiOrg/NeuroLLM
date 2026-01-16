@@ -1,0 +1,44 @@
+# Default configuration for NeuroLLM
+
+model:
+  architecture: "dendritic_classifier"
+  input_dim: 784
+  hidden_dims: [256, 128]
+  output_dim: 10
+  branches_per_layer: [8, 4]
+  
+  # Dendritic neuron settings
+  dendritic:
+    mask_type: "contiguous"  # contiguous, random, overlapping
+    spike_sharpness: 10.0    # Controls sigmoid steepness
+    learnable_thresholds: true
+    branch_threshold_init: 0.5
+    soma_threshold_init: 1.0
+    
+training:
+  batch_size: 64
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  epochs: 50
+  
+  # Spike sharpness annealing
+  anneal_sharpness: true
+  sharpness_start: 5.0
+  sharpness_end: 20.0
+  
+  # Regularization
+  branch_diversity_weight: 0.01
+  sparsity_weight: 0.001
+  
+  # Checkpointing
+  checkpoint_dir: "checkpoints"
+  save_every: 10
+  
+device:
+  prefer: "mps"  # mps, cuda, cpu
+  fallback: "cpu"
+  
+logging:
+  level: "INFO"
+  tensorboard: true
+  log_dir: "logs"
